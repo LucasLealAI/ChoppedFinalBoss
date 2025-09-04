@@ -1,0 +1,27 @@
+.botoesacima{
+    color: gray;
+
+}
+
+.assine{
+    font-size: 20px;
+    display: inline;
+    color: white;
+    background-color: red;
+    padding: 8px;
+}
+
+.titulo{
+    color: red;
+    margin: 30px
+}
+
+#div{
+    display: flex;
+    justify-content: space-around;
+    margin: 5px
+}
+
+.car{
+    margin: 30px
+}
